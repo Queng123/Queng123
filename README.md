@@ -8,8 +8,6 @@ Mainly focused on **AI** and constantly exploring new tech fields. When I'm not 
 
 **Currently working on:**
 * <img src="https://github.com/user-attachments/assets/2c696e1e-2d79-46cb-9778-889eddfc45ac" width="20" /> **[KyroEval]( https://www.kyroeval.com/)** — AI evaluation platform
-* <img width="20" height="20" alt="logo" src="https://github.com/user-attachments/assets/5c16a161-2846-4a53-b390-68ee0d7358e9" />  **[Tapply](https://trytapply.com/)** — AI powered job assistant
-
 
 ---
 

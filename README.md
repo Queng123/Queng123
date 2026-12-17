@@ -2,7 +2,7 @@
 
 <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=quentin.brejoin&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false" align="right" width="350" />
 
-### ✨ AI Software Engineer
+### ✨ Forward Deployed Engineer
 
 Mainly focused on **AI** and constantly exploring new tech fields. When I'm not shipping code, I'm probably deep into a **board game** 🎲 or traveling the world.
 
